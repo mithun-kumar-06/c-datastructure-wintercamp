@@ -1,0 +1,12 @@
+// Online C compiler (editor)
+// Write and run C online using this editor.
+
+#include <stdio.h>
+
+int main() {
+    int a=5;
+    if (a>=5){
+    printf("%d",a);
+    }
+    return 0;
+}
