@@ -1,0 +1,21 @@
+#include<stdio.h>
+
+void main()
+{
+    
+    int a=scanf("%d",&a);
+    switch(a){
+        case 1:
+        printf("a");
+        break;
+        case 2:
+        printf("b");
+        break;
+        case 3:
+        printf("c");
+        break;
+        default:
+        printf("wrong input");
+    }
+    
+}
